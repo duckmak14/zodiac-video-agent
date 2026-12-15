@@ -1,0 +1,158 @@
+[
+  {
+    "id": "aries",
+    "name": "Bạch Dương",
+    "dates": "21/3 – 19/4",
+    "element": "Lửa",
+    "voice_id": null,
+    "image_dir": "assets/images/aries",
+    "hashtags": [
+      "#bachduong",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "taurus",
+    "name": "Kim Ngưu",
+    "dates": "20/4 – 20/5",
+    "element": "Đất",
+    "voice_id": null,
+    "image_dir": "assets/images/taurus",
+    "hashtags": [
+      "#kimnguu",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "gemini",
+    "name": "Song Tử",
+    "dates": "21/5 – 21/6",
+    "element": "Khí",
+    "voice_id": null,
+    "image_dir": "assets/images/gemini",
+    "hashtags": [
+      "#songtu",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "cancer",
+    "name": "Cự Giải",
+    "dates": "22/6 – 22/7",
+    "element": "Nước",
+    "voice_id": null,
+    "image_dir": "assets/images/cancer",
+    "hashtags": [
+      "#cugiai",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "leo",
+    "name": "Sư Tử",
+    "dates": "23/7 – 22/8",
+    "element": "Lửa",
+    "voice_id": null,
+    "image_dir": "assets/images/leo",
+    "hashtags": [
+      "#sutu",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "virgo",
+    "name": "Xử Nữ",
+    "dates": "23/8 – 22/9",
+    "element": "Đất",
+    "voice_id": null,
+    "image_dir": "assets/images/virgo",
+    "hashtags": [
+      "#xunu",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "libra",
+    "name": "Thiên Bình",
+    "dates": "23/9 – 23/10",
+    "element": "Khí",
+    "voice_id": null,
+    "image_dir": "assets/images/libra",
+    "hashtags": [
+      "#thienbinh",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "scorpio",
+    "name": "Bọ Cạp",
+    "dates": "24/10 – 21/11",
+    "element": "Nước",
+    "voice_id": null,
+    "image_dir": "assets/images/scorpio",
+    "hashtags": [
+      "#bocap",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "sagittarius",
+    "name": "Nhân Mã",
+    "dates": "22/11 – 21/12",
+    "element": "Lửa",
+    "voice_id": null,
+    "image_dir": "assets/images/sagittarius",
+    "hashtags": [
+      "#nhanma",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "capricorn",
+    "name": "Ma Kết",
+    "dates": "22/12 – 19/1",
+    "element": "Đất",
+    "voice_id": null,
+    "image_dir": "assets/images/capricorn",
+    "hashtags": [
+      "#maket",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "aquarius",
+    "name": "Bảo Bình",
+    "dates": "20/1 – 18/2",
+    "element": "Khí",
+    "voice_id": null,
+    "image_dir": "assets/images/aquarius",
+    "hashtags": [
+      "#baobinh",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  },
+  {
+    "id": "pisces",
+    "name": "Song Ngư",
+    "dates": "19/2 – 20/3",
+    "element": "Nước",
+    "voice_id": null,
+    "image_dir": "assets/images/pisces",
+    "hashtags": [
+      "#songngu",
+      "#tuvi",
+      "#cunghoangdao"
+    ]
+  }
+]

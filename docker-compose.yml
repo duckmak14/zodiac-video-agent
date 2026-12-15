@@ -1,0 +1,40 @@
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:latest
+    restart: unless-stopped
+    ports:
+      - "${N8N_PORT:-5678}:5678"
+    env_file: .env
+    environment:
+      - TZ=${TZ}
+      - GENERIC_TIMEZONE=${GENERIC_TIMEZONE}
+      - N8N_ENCRYPTION_KEY=${N8N_ENCRYPTION_KEY}
+      - N8N_HOST=${N8N_HOST}
+      - N8N_PROTOCOL=${N8N_PROTOCOL}
+      - WEBHOOK_URL=${WEBHOOK_URL}
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./n8n/workflows:/workflows
+      - ./config:/data/config:ro
+      - ./output:/data/output
+      - ./data:/data/data
+    depends_on:
+      - renderer
+
+  renderer:
+    build: ./renderer
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - TZ=${TZ}
+    # Chỉ mở cổng khi cần test từ máy host; bỏ dòng này khi chạy production
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./config:/app/config:ro
+      - ./assets:/app/assets:ro
+      - ./output:/app/output
+      - ./logs:/app/logs
+
+volumes:
+  n8n_data:

@@ -1,0 +1,26 @@
+# Bí mật
+.env
+*.env.local
+
+# Dữ liệu sinh ra
+output/
+logs/
+data/
+backup/
+
+# Tài nguyên nặng (lưu trên Drive/S3)
+assets/images/**
+assets/music/**
+assets/brand/*.mp4
+!assets/**/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Hệ điều hành / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
